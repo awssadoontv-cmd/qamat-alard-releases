@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>جارٍ تنزيل برنامج قمة الأرض...</title>
+<style>body{font-family:'Segoe UI',Tahoma,sans-serif;background:#0f172a;color:#e2e8f0;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;text-align:center}a{color:#34d399;font-weight:700}</style></head>
+<body><div><h2>جارٍ تنزيل برنامج قمة الأرض...</h2><p>إذا لم يبدأ التنزيل خلال ثوانٍ <a id="l" href="https://raw.githubusercontent.com/awssadoontv-cmd/qamat-alard-releases/main/updates/QamatAlArd-Setup-1.0.2.exe">اضغط هنا</a>.</p><p><a href="../">العودة إلى صفحة البرنامج</a></p></div>
+<script>
+fetch('https://raw.githubusercontent.com/awssadoontv-cmd/qamat-alard-releases/main/updates/latest.yml?t=' + Date.now(), { cache: 'no-store' }).then(r => r.text()).then(t => {
+  const f = (t.match(/^path:\s*(.+)$/m) || [])[1]; const u = f ? 'https://raw.githubusercontent.com/awssadoontv-cmd/qamat-alard-releases/main/updates/' + f.trim() : document.getElementById('l').href;
+  document.getElementById('l').href = u; location.href = u;
+}).catch(() => { location.href = document.getElementById('l').href; });
+</script></body></html>

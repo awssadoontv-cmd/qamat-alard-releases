@@ -1,6 +1,8 @@
 # قمة الأرض — برنامج المكتب العقاري
 
 ## ⬇️ تنزيل البرنامج
+**صفحة التنزيل (رابط ثابت):** https://awssadoontv-cmd.github.io/qamat-alard-releases/
+
 **[تنزيل ملف التثبيت (Windows 10 / 11)](https://github.com/awssadoontv-cmd/qamat-alard-releases/raw/main/updates/QamatAlArd-Setup-1.0.2.exe)**
 
 ### التثبيت
