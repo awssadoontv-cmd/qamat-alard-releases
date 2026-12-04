@@ -1,8 +1,8 @@
-version: 1.0.0
+version: 1.0.1
 files:
-  - url: QamatAlArd-Setup-1.0.0.exe
-    sha512: nr00eikI0fDg7uLjOWQ+vww/tC+LUExViXjVvQi2A++iivSuD2q+QBTklTYj3zOtWoZNwRt8Dk+crhd97dLWiw==
-    size: 84486810
-path: QamatAlArd-Setup-1.0.0.exe
-sha512: nr00eikI0fDg7uLjOWQ+vww/tC+LUExViXjVvQi2A++iivSuD2q+QBTklTYj3zOtWoZNwRt8Dk+crhd97dLWiw==
-releaseDate: '2026-12-04T11:27:10.580Z'
+  - url: QamatAlArd-Setup-1.0.1.exe
+    sha512: FOXMT1/v68N3my7DXxaeH9C5+NFx8L+u8FayTvPfuuRK0BOD/DHbGus3rJjAS8zwrxlD9yk3rpDIvJUE8Xk9rw==
+    size: 84489166
+path: QamatAlArd-Setup-1.0.1.exe
+sha512: FOXMT1/v68N3my7DXxaeH9C5+NFx8L+u8FayTvPfuuRK0BOD/DHbGus3rJjAS8zwrxlD9yk3rpDIvJUE8Xk9rw==
+releaseDate: '2026-12-04T16:34:46.071Z'
