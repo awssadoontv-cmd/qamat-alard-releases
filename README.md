@@ -1,7 +1,7 @@
 # قمة الأرض — برنامج المكتب العقاري
 
 ## ⬇️ تنزيل البرنامج
-**[تنزيل ملف التثبيت (Windows 10 / 11)](https://github.com/awssadoontv-cmd/qamat-alard-releases/raw/main/updates/QamatAlArd-Setup-1.0.1.exe)**
+**[تنزيل ملف التثبيت (Windows 10 / 11)](https://github.com/awssadoontv-cmd/qamat-alard-releases/raw/main/updates/QamatAlArd-Setup-1.0.2.exe)**
 
 ### التثبيت
 1. شغّل ملف `QamatAlArd-Setup-….exe`.
